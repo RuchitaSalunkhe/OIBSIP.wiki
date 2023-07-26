@@ -53,9 +53,9 @@ matplotlib: It can be used for data visualization. However, it is not explicitly
 seaborn: It can be used for statistical data visualization. Similar to matplotlib, it is not used in the provided code.
 pip install pandas scikit-learn.
 ## Installation
-Install my-project by using any python compiler.
+1. Install my-project by using any python compiler.
 
-Then install following python libraries.
+2. Then install following python libraries.
 
 ```bash
 import numpy as np
@@ -68,5 +68,6 @@ from sklearn.metrics import accuracy_score, classification_report, confusion_mat
 ```
 3. Import Iris Dataset
 4. After importing dataset execute code which provide in repository
+
 ## Result
 The SVM model achieves high accuracy in classifying iris flowers into their respective species. The classification report and confusion matrix provide detailed performance metrics for each class.
